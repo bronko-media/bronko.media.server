@@ -78,7 +78,7 @@ GEM
     fiber-local (1.1.0)
       fiber-storage
     fiber-storage (1.0.1)
-    github_changelog_generator (1.24.1)
+    github_changelog_generator (1.25.0)
       activesupport
       async (>= 1.25.0)
       async-http-faraday
@@ -101,7 +101,7 @@ GEM
     loofah (2.25.3)
       crass (~> 1.0.2)
       nokogiri (>= 1.19.5)
-    mini_magick (5.4.1)
+    mini_magick (5.4.2)
       logger
     mini_portile2 (2.8.9)
     minitest (6.1.0)
